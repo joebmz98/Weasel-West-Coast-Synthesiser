@@ -20,8 +20,8 @@ namespace weasel
 namespace pins
 {
 // --- 2x CD74HC4067 pot muxes ---------------------------------------------------
-// Current schematic: U4 and U5 share MUX1_S0..S3. The MUX2 select pins are only
-// wired on the prototype boards; driving them anyway is harmless.
+// Current PCB: U4 and U5 share MUX1_S0..S3 on D0-D3 (WEASEL_SHARED_MUX_SELECT 1).
+// kMux2Sel is only wired on the prototype boards (WEASEL_SHARED_MUX_SELECT 0).
 const uint32_t kMux1Sel[4] = { D0, D1, D2, D3 };
 const uint32_t kMux2Sel[4] = { D4, D5, D6, D10 };  // S3 moved from D7 (SPI1_MOSI)
 const uint32_t kMux1Sig    = A0;

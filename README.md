@@ -232,6 +232,7 @@ To build it yourself:
    - `WEASEL_LED_SINK_WIRING`: `1` for the current board (LED cathodes on the AW9523, dimmable), `0` for the prototype boards.
      With `1`, `brightness` (0-255) and `kLedCurrentRange` in `leds.h` set the LED current.
    - `SEQ_STEP_SWITCHES_LATCHING`: `1` for toggle switches on the sequencer steps, `0` for momentary buttons.
+   - `WEASEL_SHARED_MUX_SELECT`: `1` for the current board (both pot muxes on D0-D3), `0` for the prototype boards (second mux on D4, D5, D6, D10).
    - `WEASEL_COMPLEX_OVERSAMPLING`: `4` (default), `2`, or `1` for the 1.1.x complex oscillator (aliasing included), to compare.
    - `WEASEL_DEBUG`: `1` prints button presses, patch changes, MIDI input and the **audio CPU load** over USB serial (115200 baud). Leave it at `0` for the web editor.
 4. Select **Daisy Seed** as the board. For the web editor, also set **Tools > USB support > CDC (generic 'Serial' supersede U(S)ART)**.

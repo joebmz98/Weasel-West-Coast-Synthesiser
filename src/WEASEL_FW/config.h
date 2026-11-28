@@ -8,7 +8,7 @@
 
 // Reported to the web pages (display only: WeaselEditor.h's PROTOCOL decides
 // compatibility). Must be defined before WeaselEditor.h is included.
-#define WEASEL_FIRMWARE_VERSION "1.2.0"
+#define WEASEL_FIRMWARE_VERSION "1.2.1"
 
 // 1 = print button presses, patch changes, pot glitches and MIDI input over USB
 // serial (115200 baud). The web editor uses the same USB port: leave this at 0
@@ -23,6 +23,13 @@
 //       Pins run in constant-current LED mode, brightness set by
 //       kLedCurrentRange / ledBrightness in leds.h.
 #define WEASEL_LED_SINK_WIRING 0
+
+// Pot mux select lines:
+//   1 = both CD74HC4067s (U4, U5) share MUX1_S0..S3 on D0-D3 (current PCB).
+//       D4, D5, D6 and D10 are unconnected and left alone.
+//   0 = prototype boards: U5 has its own select lines on D4, D5, D6, D10,
+//       driven to the same channel as U4's.
+#define WEASEL_SHARED_MUX_SELECT 1
 
 // Sequencer step buttons:
 //   1 = latching switches, step enabled/disabled by switch level (see below)
