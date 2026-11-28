@@ -44,7 +44,7 @@ WEASEL_NOINLINE inline void updateControls(Synth& s)
   // -- ENVELOPE [Buchla ASD] --
   EnvelopeGenerator& env = s.env;
   const float minTime = 0.002f;
-  const float maxTime = 5.0f;
+  const float maxTime = 2.5f;
 
   env.attackTime = fmap(pots.norm(POT_ENV_ATTACK), minTime, maxTime, Mapping::EXP);
   env.adsr.SetAttackTime(env.attackTime);
