@@ -33,6 +33,7 @@
 //   panel.h            what the buttons do, mode LEDs, panel memory
 //   controls.h         what each pot does
 //   midi_input.h       MIDI handlers;  midi_notes.h held notes;  midi_clock.h clock sync
+//   keyboard.h         WEASEL KEYS touch keyboard (4x CAP1188), played like MIDI in
 //   sequencer.h        sequential voltage source
 //   envelopes.h        envelope generator, pulsar, random voltage
 //   oscillators.h      modulation and complex oscillators (oversampled, anti-aliased)
@@ -85,6 +86,7 @@
 #include "controls.h"
 #include "panel.h"
 #include "midi_input.h"
+#include "keyboard.h"
 #include "audio.h"
 #include "cpu_meter.h"
 
@@ -100,6 +102,7 @@ Editor editor;  // github.com/joebmz98/Weasel-Flasher
 using namespace weasel;
 
 Buttons buttons;
+Keyboard keyboard;  // WEASEL KEYS, if plugged in
 PanelMemory panelMemory;
 CpuMeter cpuMeter;
 
@@ -166,6 +169,9 @@ void setup()
   // -- MIDI --
   beginMidi();
 
+  // -- WEASEL KEYS (optional): after beginMidi(), which claims D13 as USART1 TX --
+  keyboard.begin(millis());
+
   // -- WEB EDITOR: MIDI channel (kept in QSPI), panel modes, restart into DFU --
   editor.onBootloader = []() { hw.ResetToBootloader(); };
   editor.readPanel = readPanelForEditor;
@@ -212,6 +218,9 @@ void loop()
   // MIDI
   drainMidi();
   synth.midiClock.checkActivity(millis());
+
+  // WEASEL KEYS: touched keys go in as MIDI notes
+  if (keyboard.poll(synth.midi, now)) editor.activity();
 
   // WEB EDITOR: report MIDI state, answer requests from the USB port
   bool clockReceiving = synth.midiClock.receiving(millis());

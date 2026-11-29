@@ -39,6 +39,10 @@ const uint32_t kPatchSources[4] = { D17, D18, D19, D20 };  // physical pins 24..
 const uint32_t kMidiRx = 14;  // D14, physical pin 15
 
 // I2C uses the default Wire pins: D11 (SCL) / D12 (SDA)
+
+// --- WEASEL KEYS touch keyboard IRQ (shared CAP1188 ALERT#, open drain) ---------
+// Physical pin 14 = USART1 TX. MIDI only receives, so the pin is used as a GPIO input.
+const uint32_t kKeysIrq = D13;
 }  // namespace pins
 
 // =============================================================================
