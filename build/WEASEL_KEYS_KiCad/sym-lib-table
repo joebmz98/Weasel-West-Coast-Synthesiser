@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "WEASEL_KEYS")(type "KiCad")(uri "${KIPRJMOD}/WEASEL_KEYS.kicad_sym")(options "")(descr "WEASEL KEYS project symbols"))
+)
