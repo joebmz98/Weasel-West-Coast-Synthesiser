@@ -5448,6 +5448,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C2652057"
+			(at 38.1 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Manufacturer" "Microchip"
 			(at 38.1 43.18 0)
 			(effects
@@ -6714,6 +6723,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 25.4 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "JLCPCB ID" "C14663"
 			(at 25.4 69.85 0)
 			(effects
@@ -6879,6 +6897,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C22807"
+			(at 40.64 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "4f1dfa35-0828-4d6a-97fb-cdfcea790e66")
 		)
@@ -7027,6 +7054,15 @@
 			)
 		)
 		(property "Description" "BL corner touch controller, I2C 0x2A"
+			(at 101.6 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part #" "C2652057"
 			(at 101.6 43.18 0)
 			(effects
 				(font
@@ -8346,6 +8382,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 88.9 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "JLCPCB ID" "C14663"
 			(at 88.9 69.85 0)
 			(effects
@@ -8511,6 +8556,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C25808"
+			(at 104.14 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "10155df5-37ec-44db-9fbb-278cd5df9f62")
 		)
@@ -8659,6 +8713,15 @@
 			)
 		)
 		(property "Description" "TR corner touch controller, I2C 0x2B"
+			(at 165.1 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part #" "C2652057"
 			(at 165.1 43.18 0)
 			(effects
 				(font
@@ -9978,6 +10041,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 152.4 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "JLCPCB ID" "C14663"
 			(at 152.4 69.85 0)
 			(effects
@@ -10143,6 +10215,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C25803"
+			(at 167.64 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "59215b26-77f8-4d6c-8345-3170a37c2fb9")
 		)
@@ -10291,6 +10372,15 @@
 			)
 		)
 		(property "Description" "BR corner touch controller, I2C 0x2C"
+			(at 317.5 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part #" "C2652057"
 			(at 317.5 43.18 0)
 			(effects
 				(font
@@ -11565,6 +11655,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 304.8 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "JLCPCB ID" "C14663"
 			(at 304.8 69.85 0)
 			(effects
@@ -11730,6 +11829,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C23254"
+			(at 320.04 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "dfc2cd42-eb1e-45bf-803d-ec69b673067c")
 		)
@@ -11886,6 +11994,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C186405"
+			(at 360.68 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "JLCPCB ID" "C186405"
 			(at 360.68 43.18 0)
 			(effects
@@ -12010,6 +12127,15 @@
 			)
 		)
 		(property "Description" "TL corner header (KEYS main)"
+			(at 30.48 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part #" "C32713288"
 			(at 30.48 132.08 0)
 			(effects
 				(font
@@ -12555,6 +12681,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C5160823"
+			(at 30.48 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "426f51d3-6e88-4c8c-8334-2c423c971541")
 		)
@@ -13084,6 +13219,15 @@
 			)
 		)
 		(property "Description" "BL corner header (KEYS main)"
+			(at 81.28 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part #" "C32713288"
 			(at 81.28 132.08 0)
 			(effects
 				(font
@@ -13719,6 +13863,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C5160823"
+			(at 81.28 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "603c6826-d8e1-4433-abb1-ba05a5a844bc")
 		)
@@ -14338,6 +14491,15 @@
 			)
 		)
 		(property "Description" "TR corner header (KEYS main)"
+			(at 132.08 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part #" "C32713288"
 			(at 132.08 132.08 0)
 			(effects
 				(font
@@ -14973,6 +15135,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C5160823"
+			(at 132.08 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "8ee9305f-a011-4355-9547-1cea1f7e0f55")
 		)
@@ -15600,6 +15771,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C32713288"
+			(at 182.88 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "34f2979b-272c-45dc-98cb-f52d20edabf7")
 		)
@@ -16129,6 +16309,15 @@
 			)
 		)
 		(property "Description" "BR corner socket (key panel)"
+			(at 182.88 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part #" "C5160823"
 			(at 182.88 172.72 0)
 			(effects
 				(font

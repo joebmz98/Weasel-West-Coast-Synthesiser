@@ -170,6 +170,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C5160823"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a9be74d-4eb4-4d68-8f9b-0b724e780fc8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/025ef0bc-4f87-4ae9-bb4f-f41d5d01b59e")
 		(sheetname "/")
@@ -1507,6 +1520,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C32713288"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a49c153e-45e0-494e-bbbe-1c929c5ea6e0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/e7d46b6c-39ff-41ab-9ea4-ccd1d9ab742d")
 		(sheetname "/")
@@ -2623,6 +2649,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C23254"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "00dac6ee-4823-4ce0-8836-cf4c38109f10")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Specifications" "82k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
@@ -2636,7 +2675,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2649,7 +2688,7 @@
 				)
 			)
 		)
-		(property "Part Number" ""
+		(property "Part Number" "0603WAF8202T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2675,7 +2714,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" ""
+		(property "JLCPCB ID" "C23254"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2999,6 +3038,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C186405"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bdad62e6-8167-4ac8-a4ac-3608159b5c8a")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4810,6 +4862,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2652057"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b2803fa-feec-4a92-9c44-ffc4bcbacfed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "Microchip"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -5443,6 +5508,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C5160823"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6940a77-3dc9-47d2-8be6-a44a80221a2d")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6548,6 +6626,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "36abd29e-cfae-48b7-93d3-38e044b72e4b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
 			(at 0 0 0)
 			(unlocked yes)
@@ -6846,6 +6937,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C5160823"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c70d877d-bac2-419f-8c2c-9639455f69e3")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7995,6 +8099,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4cac4f6-6af8-4dc8-a3a4-380851e81227")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
 			(at 0 0 90)
 			(unlocked yes)
@@ -8201,6 +8318,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b37ecb23-8784-4b50-8dd7-a5769741cf17")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
 			(at 0 0 90)
 			(unlocked yes)
@@ -8401,6 +8531,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b44b9faf-bcdd-41c4-8691-0c8396a5f467")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C2652057"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "081eb0b8-56a2-438b-9dc0-b4cb7695d3f8")
 			(effects
 				(font
 					(size 1 1)
@@ -10277,6 +10420,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e3b0f179-ce67-4475-997c-864d95be2c61")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
 			(at 0 0 0)
 			(unlocked yes)
@@ -11629,6 +11785,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C32713288"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12a5cdc0-b3c4-4997-840d-0139980828ae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/aea5bcce-026e-468a-82d2-d6c80f47140f")
 		(sheetname "/")
@@ -12745,6 +12914,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C22807"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0824e233-7854-4329-b88f-63b64a4401f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Specifications" "150k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
@@ -12758,7 +12940,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12771,7 +12953,7 @@
 				)
 			)
 		)
-		(property "Part Number" ""
+		(property "Part Number" "0603WAF1503T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12797,7 +12979,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" ""
+		(property "JLCPCB ID" "C22807"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13165,6 +13347,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C32713288"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "667c5b8f-0448-4d53-94eb-094dd0f598f6")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -14141,6 +14336,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C5160823"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77e4c4fa-180a-4b67-9550-f78e85ec5d88")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16051,6 +16259,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2652057"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62e84d5b-b620-4aa0-b58a-213d2b0b0101")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "Microchip"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -16588,6 +16809,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C32713288"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f27198ff-8a41-4712-bb10-a68c52d7483a")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17568,6 +17802,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25803"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b0b70580-79a5-4788-8403-20e0b2f1c507")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Specifications" "100k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
@@ -17581,7 +17828,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17594,7 +17841,7 @@
 				)
 			)
 		)
-		(property "Part Number" ""
+		(property "Part Number" "0603WAF1003T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17620,7 +17867,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" ""
+		(property "JLCPCB ID" "C25803"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17852,6 +18099,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25808"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8bc986df-a559-4587-b295-ed5d81d64881")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Specifications" "120k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
@@ -17865,7 +18125,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17878,7 +18138,7 @@
 				)
 			)
 		)
-		(property "Part Number" ""
+		(property "Part Number" "0603WAF1203T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17904,7 +18164,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" ""
+		(property "JLCPCB ID" "C25808"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18130,6 +18390,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fb636f25-96e1-400e-95d3-eb4a601168dc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C2652057"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f902d5f-03f5-4139-8653-2d37a7c3c989")
 			(effects
 				(font
 					(size 1 1)
